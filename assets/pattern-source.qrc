@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/autoconfig/code">
+        <file alias="src/components/CarFactory.hpp">../src/components/CarFactory.hpp</file>
+        <file alias="src/components/Car.hpp">../src/components/Car.hpp</file>
+        <file alias="src/decorators/CarDecorator.cpp">../src/decorators/CarDecorator.cpp</file>
+        <file alias="src/decorators/CarDecorator.hpp">../src/decorators/CarDecorator.hpp</file>
+        <file alias="src/decorators/Options.hpp">../src/decorators/Options.hpp</file>
+        <file alias="src/payments/PaymentStrategy.cpp">../src/payments/PaymentStrategy.cpp</file>
+        <file alias="src/payments/PaymentStrategy.hpp">../src/payments/PaymentStrategy.hpp</file>
+        <file alias="src/game/Game.hpp">../src/game/Game.hpp</file>
+        <file alias="src/game/Observer.hpp">../src/game/Observer.hpp</file>
+        <file alias="src/game/Game.cpp">../src/game/Game.cpp</file>
+        <file alias="src/game/GameManager.hpp">../src/game/GameManager.hpp</file>
+        <file alias="src/game/GameManager.cpp">../src/game/GameManager.cpp</file>
+    </qresource>
+</RCC>
