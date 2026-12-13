@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="736" viewBox="0 0 1200 736" role="img">
+<title>AutoConfig · Observer</title>
+<desc>Game broadcasts score and health changes to two C++ observers.</desc>
+<rect width="1200" height="736" fill="#fbfaf6"/>
+<text x="46" y="68" font-family="Segoe UI" font-size="34" font-weight="700" fill="#273840">AutoConfig · Observer</text>
+<text x="46" y="108" font-family="Segoe UI" font-size="17" font-weight="400" fill="#273840">Game broadcasts score and health changes to two C++ observers.</text>
+<rect x="60" y="169" width="470" height="294" rx="7" fill="#fffefa" stroke="#9aa7a5"/>
+<rect x="61" y="170" width="468" height="45" rx="6" fill="#eaddc6"/>
+<text x="76" y="199" font-family="Segoe UI" font-size="21" font-weight="700" fill="#273840">Game  «subject»</text>
+<text x="76" y="239" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">− score_ : int</text>
+<text x="76" y="267" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">− health_ : int</text>
+<text x="76" y="295" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">− observers_ : vector&lt;Observer*&gt;</text>
+<text x="76" y="323" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">+ attach(observer : Observer&amp;) : void</text>
+<text x="76" y="351" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">+ detach(observer : Observer&amp;) : void</text>
+<text x="76" y="379" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">+ updateReadings(score, health) : bool</text>
+<text x="76" y="407" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">− notify() : void</text>
+<rect x="679" y="169" width="462" height="153" rx="7" fill="#fffefa" stroke="#9aa7a5"/>
+<rect x="680" y="170" width="460" height="45" rx="6" fill="#d4e5ee"/>
+<text x="695" y="199" font-family="Segoe UI" font-size="21" font-weight="700" fill="#273840">Observer  «abstract»</text>
+<text x="695" y="239" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">+ update(score : int, health : int) : void</text>
+<text x="695" y="267" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">+ virtual ~Observer()</text>
+<path d="M530 245H679" fill="none" stroke="#405158" stroke-width="1.8"/>
+<text x="555" y="232" font-family="Segoe UI" font-size="16" font-weight="400" fill="#273840">subscribers</text>
+<text x="634" y="267" font-family="Segoe UI" font-size="16" font-weight="400" fill="#273840">0..*</text>
+<path d="M688 487V401H910V336" fill="none" stroke="#405158" stroke-width="1.8" stroke-dasharray="7 5"/>
+<path d="M1021 487V401H910" fill="none" stroke="#405158" stroke-width="1.8" stroke-dasharray="7 5"/>
+<path d="M910 322l-8 14h16Z" fill="#fbfaf6" stroke="#405158" stroke-width="1.8"/>
+<rect x="545" y="487" width="288" height="151" rx="7" fill="#fffefa" stroke="#9aa7a5"/>
+<rect x="546" y="488" width="286" height="45" rx="6" fill="#d8e9df"/>
+<text x="561" y="517" font-family="Segoe UI" font-size="21" font-weight="700" fill="#273840">ScoreObserver</text>
+<text x="561" y="557" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">− score_ : int</text>
+<text x="561" y="585" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">+ update(score, health)</text>
+<rect x="853" y="487" width="288" height="151" rx="7" fill="#fffefa" stroke="#9aa7a5"/>
+<rect x="854" y="488" width="286" height="45" rx="6" fill="#d8e9df"/>
+<text x="869" y="517" font-family="Segoe UI" font-size="21" font-weight="700" fill="#273840">HealthObserver</text>
+<text x="869" y="557" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">− health_ : int</text>
+<text x="869" y="585" font-family="Consolas" font-size="16" font-weight="400" fill="#273840">+ update(score, health)</text>
+<text x="60" y="522" font-family="Segoe UI" font-size="17" font-weight="400" fill="#273840">Game calls notify() when the simulator</text>
+<text x="60" y="550" font-family="Segoe UI" font-size="17" font-weight="400" fill="#273840">reports a changed score or health</text>
+<text x="60" y="578" font-family="Segoe UI" font-size="17" font-weight="400" fill="#273840">reading.</text>
+<text x="60" y="686" font-family="Segoe UI" font-size="16" font-weight="400" fill="#273840">Solid line = subscription association. Dashed hollow triangle = implements Observer.</text>
+</svg>
+
